@@ -1,0 +1,14 @@
+• 美股：关注12月4日非农就业报告对12月加息概率的影响、英伟达听证会后的出口管制进展、特斯拉股东大会投票结果的公布。
+• 商品与汇率：关注金价能否站稳3,750美元、原油库存连续第四周增加后的油价走势、美元指数五连涨后的方向、人民币中间价6.7052（2022年7月以来最强）后的走势。
+
+数据来源
+A股指数、成交额、涨跌家数、涨停／跌停、情绪温度：ashare复盘 https://ashare.syq.net.cn/reviews/2026-12-03.html；Longbridge／智通财经；同花顺（Wind）；东方财富；指股网。
+宽基ETF收盘价、区间回报、均线自算：Finnhub（日K线收盘价）与stockanalysis.com交叉核对；均线值由本简报根据Finnhub日收盘价自行计算，方法已验证（复现第12期12月2日均线值，误差0.0001以内）。
+主力资金、板块表现：东方财富（申万一级行业）；融资余额：Wind／同花顺iFinD；ETF资金流向：同花顺iFinD／东方财富Choice（据格隆汇）。
+美股指数、个股、VIX：portfolio-terminal.com；AP（via The Herald Review）；investinglive；swingfolio；Finnhub。
+美国经济数据（初请失业金、ISM服务业PMI）、美联储加息概率：美国劳工部；ISM；Briefing.com；LSEG；FactSet；CME FedWatch（市场定价）。
+利率、汇率、商品：ChinaBond（中国10年期国债收益率）；彭博／新浪（美国国债收益率）；Kilambi（人民币中间价、在岸人民币）；Rigzone／彭博（WTI、布伦特原油）；Finnhub（现货金、白银、比特币）。
+政策与消息：中国特种化工集团组建（国务院国资委公告，2026年12月2日）；量子科技（NSA与八大科技巨头联合声明；Anthropic 11月30日论文；电科网安12月2日披露）；黄仁勋参议院听证会（参议院银行委员会，2026年12月3日）；特斯拉股东大会（2026年12月3日，奥斯汀）。
+本期简报由贾维斯生成，数据截至2026年12月03日收盘（A股）／12月3日美东收盘（美股）；12月2日融资余额、12月2日ETF资金流向。未核实处已在第九节列出。
+
+全文链接：https://docs.google.com/document/d/1l_xJE0SpJnU6K1ZjuT1bd4m_iPDJz9fT41lil6AM99s/edit?usp=drivesdk
