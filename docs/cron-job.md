@@ -3,8 +3,9 @@
 - 任务 id：`weekly-trend-allocation-briefing`（历史命名，实际为每日任务）
 - 标题：每日趋势与配置简报
 - 日程：工作日（周一至周五）09:00，北京时间；节假日休市跳过
-- 下次运行：第 2 期，2026-11-18（周三）09:00
+- 下次运行：第 3 期，2026-11-19（周四）09:00
 - 交付：本聊天（链接 + 摘要）、飞书（完整版全文）、Telegram（完整版全文，分段）
+- Google Drive 文件夹：趋势与全天候配置简报（文件夹 ID：1R1ITlhJg9aimFs-HrnK-IW1qO9a1JxIK），每期文档发布后移入；第 1、2 期已移入
 
 ## 执行步骤（任务正文）
 
@@ -35,12 +36,11 @@
    乱码），修正后再发布。简报结构固定：结论（前置）、事实（A股指数表、市场情绪、
    近期调整对照、外围与宏观）、全天候参考组合对照、趋势系统与仓位、推断、未知、
    本周关注、数据来源。趋势系统规则固定（见 `state.json` 的 trend_system）。
-5. 发布：创建新 Google Doc（标题格式：趋势与全天候配置简报 · 第N期（YYYY年MM月DD日）），
-   用 Drive 上传 docx 转换填充；再读回验证（章节、表格、关键数字齐全）后才算完成。
+5. 发布：直接在文件夹里创建新文档，不再经过根目录、不再有“移入文件夹”步骤、不再等待移动审批卡。命令：`drive files create --json '{"name":"趋势与全天候配置简报 · 第N期（YYYY年MM月DD日）","mimeType":"application/vnd.google-apps.document","parents":["1R1ITlhJg9aimFs-HrnK-IW1qO9a1JxIK"]}' --upload editions/briefing-NN.docx --upload-content-type application/vnd.openxmlformats-officedocument.wordprocessingml.document`；一次创建即在固定文件夹内并完成 docx 转换。再读回验证（章节、表格、关键数字齐全）后才算完成；用 files get 核对 parents 为文件夹 ID。（2026-12-07 用户批准改流程；第 14 期曾因移动卡等待约 88 分钟迟到；新路径已于 2026-12-07 实测：直接建入文件夹无需审批卡，测试文档已删除。）若 files create 带 parents 失败，改用旧路径（docs create 建在根目录＋上传，再 files update 加 addParents 移入文件夹）并在本聊天说明原因，不要静默。
 6. 更新 `state.json`（新一期的点位、回报、情绪基线、趋势信号与仓位、文档 ID 与链接、
    无变化计数、未解决的未知项）。
-7. 同步发送：新一期简报的链接与核心变化摘要发到本聊天；完整版全文发到飞书与
+7. 同步发送：新一期简报发布后立即发送，不等 GitHub 推送：新一期简报的链接与核心变化摘要发到本聊天；完整版全文发到飞书与
    Telegram（Telegram 单条上限 4096 字符，按段落切分；见 `generator/extract_text.py`）。
    某处发送失败时在本聊天里说明原因，不要静默。
-8. 推送本仓库：按 GitHub 连接器的 snapshot-push 流程，将本期新增/变更的文本文件
+8. 推送本仓库（最后一步）：按 GitHub 连接器的 snapshot-push 流程，将本期新增/变更的文本文件
    提交到本仓库（`main` 分支）。
