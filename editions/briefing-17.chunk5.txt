@@ -1,0 +1,35 @@
+• 11. 510050分红官方来源未取得：除息日2026年12月2日、每份0.052元、股权登记日12月1日、发放日12月7日据stockanalysis表格核实，华夏基金公告／巨潮官方公告尚未取得；复权均线按文档方法A（除息日后收盘价+0.052元）自算，第15–16期所载复权MA20值方向错误已更正（见第七节）。
+• 12. 费城半导体指数9,228.15点（+3.29%）为Yahoo延迟报价，未单独核实。
+• 13. 中央经济工作会议召开日期：多家媒体预估12月10–11日，官方日期截至12月9日未公布（新华社通稿待发）。
+• 14. 黄仁勋众议院情报委员会闭门作证日期未获第二来源确认。
+• 15. 12月2日计算机／电子主力资金具体数值与12月2日主力合计、11月26日情绪温度：遗留未知项，未核实。
+• 16. 沪深京三市合计14,313亿元（北交所95.23亿元）据ashare funds页，未单独核实。
+• 17. Anthropic关于格密码的论文细节、电科网安QKD专线范围：未核实。
+
+十、本周关注
+• 12月10日：12月10日（今日，北京时间21:30）：美国11月CPI公布（预期环比0.0%、同比+3.7%，核心环比+0.2%、同比+2.9%），为FOMC加息后首个关键数据，关注是否强化2027年加息预期。
+• 中央经济工作会议：中央经济工作会议预估12月10–11日召开（官方未公布），关注新华社通稿与2026年经济工作部署。
+• A股：A股：成交能否回到1.5万亿元上方、沪指3,613.72点低点能否守住、科创50能否连续第三天收涨、电科网安5进6、涨停能否守住45家、红盘率能否回到30%以上、五只宽基ETF能否守住MA20（510300已跌回MA20下方）。
+• 美股：美股：FOMC点阵图消化、美光／博通财报后走势、英伟达10-Q后续、黄仁勋众议院情报委员会闭门作证（日期待确认）。
+• 商品与汇率：商品与汇率：金价3,864美元能否站稳、油价、美元指数104.65附近、人民币中间价6.7081后走势。
+• 下次FOMC：下次FOMC会议1月26–27日；沃勒主张加息50bp，但若美联储发出1月加息信号也可支持25bp。
+
+十一、数据来源
+• ashare review 2026-12-09：https://ashare.syq.net.cn/reviews/2026-12-09.html（指数、涨跌家数、涨停／跌停、封板率、连板、情绪温度、行业、主力资金、主题）
+• ashare funds 2026-12-09：https://ashare.syq.net.cn/funds/2026-12-09.html（成交、两融官方口径、ETF资金流向、行业主力iFinD口径）
+• ETF罗盘 2026-12-09 22:00夜间最终版：https://etf.peekabo.cc/blog/2026-12-09/（98只ETF收盘、中观逆风等级、权益仓位）
+• Finnhub：510300／588000／510500／159629／510050日K线（252个交易日，截至2026年12月9日收盘），均线自算；12月8日复算与第16期所载值完全一致
+• 同花顺iFinD 12月8日ETF资金流向：https://stock.10jqka.com.cn/20261209/c682679426.shtml
+• 格隆汇／TradingView 12月9日ETF资金流向：https://tw.tradingview.com/news/gelonghui:bf0834423acdf:0/；第一财经：https://www.eeo.news/2026/1210/1643727.shtml
+• 东财股吧观市手记（两融12月8日、10年期国债）：https://guba.eastmoney.com/news,sh510050,1807838497.html
+• 国家统计局 11月CPI／PPI：https://www.stats.gov.cn/sj/sjjd/202612/t20261209_1966047.html
+• FOMC决议：新浪财经 https://finance.sina.cn/stock/ggyj/2026-12-10/detail-inkcqznr3699603.d.html；BigGo Finance https://finance.biggo.com/news/8f64772a-51ab-4a65-ad65-b4e1fb094529
+• 美股收盘：stockmarketwatch https://stockmarketwatch.com/digest/2026-12-09；RYZM https://ryzm.app/articles/us-close-december-9-2026/；Longbridge https://longbridge.com/en/news/308258465
+• 英伟达10-Q：https://www.globalbankingandfinance.com/nvidia-files-delayed-quarterly-report-governance-china-chip/；https://cryptobriefing.com/nvidia-implements-fixes-material-weaknesses/
+• 商品：Finobird https://finobird.com/digest/read/commodity-market-digest-gold-holds-3800-as-crude-slips-ahead-of-fed-december-9-2026-2026-12-09/；Vista https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/
+• 美国11月CPI前瞻：https://news.wiseproptrader.com/2026/12/us-cpi-november-2026-preview-thursday-december-10-fed-hike/
+• 中央经济工作会议：https://admiralmarkets.com/education/articles/fundamental-analysys/central-economic-work-conference-2026
+• 人民币中间价：https://www.bifu.co/news/detail/pboc-sets-yuan-reference-rate-at-6-7081-versus-6-6698-estimate
+本简报为规则系统输出与公开数据整理，非个性化投资建议。事实、推断、未知严格分开；未核实处已标注未知。
+
+全文链接：https://docs.google.com/document/d/1I6QzPR_FvOH_u4L_t8GPlrHUS4mMhLaec6bEo4xchRw/edit?usp=drivesdk
